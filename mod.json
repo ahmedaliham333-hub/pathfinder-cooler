@@ -1,0 +1,9 @@
+{
+  "geode": "5.11.2",
+  "gd": { "win": "2.2081", "android": "2.2081" },
+  "id": "player.pathfinder",
+  "name": "Pathfinder Bot",
+  "version": "v1.0.0",
+  "developer": "player",
+  "description": "Searches for the press timings that get through a level."
+}
